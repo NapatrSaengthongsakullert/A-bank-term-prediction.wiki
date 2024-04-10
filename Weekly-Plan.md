@@ -4,7 +4,7 @@ Weekly plan for this project!
 | ------------- | ------------- |
 | 1 | Write project proposal  |
 |  | Revision project proposal  |
-|  | Create a repository on GitHub.  |
+|  | Create a repository on GitHub  |
 | 2  | Design UI  |
 |   | Implement UI  |
 | 3  |   |
