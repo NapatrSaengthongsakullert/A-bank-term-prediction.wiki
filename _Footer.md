@@ -1,0 +1,1 @@
+![](https://github.com/NapatrSaengthongsakullert/A-bank-term-prediction/blob/main/screenshots/uml_diagram.png)
